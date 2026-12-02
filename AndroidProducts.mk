@@ -1,0 +1,5 @@
+PRODUCT_MAKEFILES := \
+    $(LOCAL_DIR)/twrp_A67L.mk
+
+COMMON_LUNCH_CHOICES := \
+    twrp_A67L-eng
